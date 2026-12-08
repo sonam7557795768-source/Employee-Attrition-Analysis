@@ -1,0 +1,10 @@
+issue,rule_applied,rows_affected
+Leading or trailing whitespace,Trimmed extra spaces from text columns.,0
+Missing values,No missing values found.,0
+Duplicate employee IDs,Checked EmployeeNumber for duplicate IDs.,0
+Exact duplicate records,Detected duplicate rows without silently deleting them.,0
+Numeric Attrition flag,Mapped Yes to 1 and No to 0.,1470
+Constant columns,"Removed verified constant columns: ['EmployeeCount', 'Over18', 'StandardHours']",1470
+Missing tenure,Checked original missing values in YearsAtCompany.,0
+Salary outliers,Identified outliers using the IQR method.,114
+Single employee departments,Identified departments containing only one employee.,0
